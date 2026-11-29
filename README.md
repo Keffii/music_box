@@ -45,9 +45,7 @@ favorites, and your guest data moves over when you sign up.
 
 ## Preview
 <p align="center">
-  <a href="docs/music-box-demo.mp4"><img src="docs/music-box-demo.gif" alt="Demo: the ESP32 remote, phone and desktop switching to the same song at once" width="100%"/></a>
-  <br/>
-  <sub>Click the GIF to watch the full video with sound.</sub>
+  <img src="docs/music-box-demo.gif" alt="Demo: the ESP32 remote, phone and desktop switching to the same song at once" width="100%"/>
 </p>
 
 <table>
